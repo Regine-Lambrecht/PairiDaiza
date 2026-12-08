@@ -1,1 +1,9 @@
+body {
+      margin: 0; /* Supprime les marges par défaut du navigateur */
+    }
 
+    .full-width {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
